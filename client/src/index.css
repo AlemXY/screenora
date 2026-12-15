@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-screenora-bg: #00031c;
+  --color-screenora-purple: #6a62f2;
+  --color-screenora-violet: #8c5cf9;
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #1d2142 inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff;
+  transition: background-color 9999s ease-out 0s;
+}
+
+.prose-screenora p {
+  margin-top: 0.75rem;
+}
+
+.prose-screenora p:first-child {
+  margin-top: 0;
+}
+
+.prose-screenora strong,
+.prose-screenora b {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.prose-screenora em,
+.prose-screenora i {
+  color: #c4b5fd;
+  font-style: italic;
+}
+
+.prose-screenora ul,
+.prose-screenora ol {
+  margin-top: 0.75rem;
+  padding-left: 1.5rem;
+}
+
+.prose-screenora ul {
+  list-style: disc;
+}
+
+.prose-screenora ol {
+  list-style: decimal;
+}
+
+.prose-screenora li + li {
+  margin-top: 0.35rem;
+}

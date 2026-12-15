@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171c35"/><stop offset="1" stop-color="#080b1d"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a62f2"/><stop offset="1" stop-color="#8c5cf9"/></linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#f)"/>
+  <rect x="40" y="40" width="520" height="820" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="3"/>
+  <circle cx="300" cy="390" r="100" fill="url(#g)"/>
+  <path d="M270 320v140l120-70z" fill="#fff"/>
+  <text x="300" y="570" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="4">SCREENORA</text>
+  <text x="300" y="620" text-anchor="middle" fill="#ffffff" fill-opacity=".55" font-family="Arial,sans-serif" font-size="20">CONTENIDO</text>
+</svg>
